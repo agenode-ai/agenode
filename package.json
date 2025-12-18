@@ -1,0 +1,15 @@
+{
+  "name": "agenode",
+  "version": "1.9.5",
+  "type": "module",
+  "author": "zt3xdv",
+  "bin": {
+    "agenode": "./bin/agenode"
+  },
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
